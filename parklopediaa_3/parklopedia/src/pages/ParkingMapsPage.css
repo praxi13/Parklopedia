@@ -1,0 +1,25 @@
+.map-container {
+  background: linear-gradient(135deg, #ff9933 0%, #138808 100%); /* Saffron and Green colors */
+  height: 80vh;
+  width: 100%;
+  margin: 1rem auto;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 8px 16px rgba(0,0,0,0.2);
+}
+
+.leaflet-container {
+  height: 100%;
+  width: 100%;
+  z-index: 1;
+} /* Added missing closing brace */
+
+.leaflet-tile {
+  filter: hue-rotate(20deg) saturate(1.2) !important;
+}
+
+.leaflet-control-attribution {
+  background: rgba(255, 255, 255, 0.8) !important;
+  border-radius: 4px;
+  padding: 2px 8px;
+}

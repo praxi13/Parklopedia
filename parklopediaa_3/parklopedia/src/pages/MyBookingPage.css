@@ -1,0 +1,185 @@
+.my-booking-page {
+  padding: 2rem;
+  min-height: 80vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  background: linear-gradient(135deg, var(--text-light) 0%, #e4e8eb 100%);
+}
+
+.booking-container {
+  max-width: 900px;
+  margin: 0 auto;
+  width: 100%;
+  animation: fadeIn 0.5s ease-out;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.booking-list {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+  margin-top: 2rem;
+  width: 100%;
+}
+
+.booking-card {
+  background: var(--text-light);
+  border-radius: var(--border-radius);
+  padding: 1.5rem;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+  color: var(--text-dark);
+  transition: box-shadow 0.3s ease;
+  width: 100%;
+  border-left: none;
+}
+
+.booking-card:hover {
+  box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+}
+
+.booking-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 1.5rem;
+  border-bottom: 1px solid #eee;
+  padding-bottom: 1rem;
+}
+
+.booking-header h3 {
+  color: var(--primary-color);
+  font-size: 1.25rem;
+  font-weight: 600;
+}
+
+.booking-details {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1.5rem;
+  margin-bottom: 1.5rem;
+  text-align: left;
+}
+
+.booking-detail-item {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.booking-detail-label {
+  font-size: 0.85rem;
+  color: #666;
+  font-weight: 500;
+}
+
+.booking-detail-value {
+  font-weight: 600;
+  color: var(--text-dark);
+}
+
+.status {
+  padding: 0.5rem 1rem;
+  border-radius: 20px;
+  font-size: 0.9rem;
+  font-weight: 600;
+  width: fit-content;
+  margin: 0 auto;
+}
+
+.btn.primary-btn {
+  background-color: var(--primary-color);
+  color: var(--text-light);
+  border: none;
+  padding: 0.5rem 1rem;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+  font-weight: 600;
+  letter-spacing: 0.5px;
+  text-transform: uppercase;
+  font-size: 0.85rem;
+}
+
+.btn.primary-btn:hover {
+  background-color: #1B5E20;
+  transform: none;
+  box-shadow: none;
+}
+
+.extend-form {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 1rem;
+  background: #f5f7fa;
+  border-radius: 10px;
+  padding: 1.2rem 1rem;
+  margin-top: 1rem;
+  box-shadow: 0 2px 8px rgba(30,60,114,0.06);
+  animation: fadeIn 0.5s;
+}
+
+.extend-form label {
+  font-weight: 500;
+  color: #1976d2;
+  margin-bottom: 0.5rem;
+}
+
+.extend-form input[type="number"] {
+  margin-left: 0.5rem;
+  padding: 0.3rem 0.7rem;
+  border-radius: 5px;
+  border: 1px solid #b0bec5;
+  width: 60px;
+  font-size: 1rem;
+}
+
+.extend-form p {
+  font-size: 1.1rem;
+  color: #333;
+  margin: 0.5rem 0;
+}
+
+.extend-form-buttons {
+  display: flex;
+  gap: 1rem;
+  width: 100%;
+}
+
+.confirm-btn, .cancel-btn {
+  padding: 0.5rem 1.5rem;
+  border-radius: 6px;
+  font-size: 1rem;
+  font-weight: 600;
+  border: none;
+  cursor: pointer;
+  transition: background 0.3s, color 0.3s, box-shadow 0.3s;
+  box-shadow: 0 2px 8px rgba(30,60,114,0.08);
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.confirm-btn {
+  background: #43a047;
+  color: #fff;
+}
+
+.confirm-btn:hover {
+  background: #2e7d32;
+}
+
+.cancel-btn {
+  background: #fff;
+  color: #ff5252;
+  border: 2px solid #ff5252;
+}
+
+.cancel-btn:hover {
+  background: #ff5252;
+  color: #fff;
+}

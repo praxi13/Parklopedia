@@ -1,0 +1,61 @@
+.booking-confirmation-page {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+  text-align: center;
+}
+
+.confirmation-card {
+  background-color: #fff;
+  padding: 20px;
+  border-radius: 8px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  margin-bottom: 20px;
+}
+
+.qr-code {
+  margin: 20px 0;
+}
+
+.btn.primary {
+  background-color: #007bff;
+  color: #fff;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 5px;
+  cursor: pointer;
+  text-align: center;
+}
+
+.btn.primary:hover {
+  background-color: #0056b3;
+}
+
+@media print {
+  .btn.primary {
+    display: none;
+  }
+
+  .booking-confirmation-page {
+    margin: 0 !important;
+    padding: 0 !important;
+    box-shadow: none;
+  }
+
+  .confirmation-card {
+    font-size: 14pt;
+    line-height: 1.5;
+  }
+
+  .qr-code {
+    margin: 20px auto;
+    text-align: center;
+  }
+
+  .qr-code canvas {
+    width: 200px !important;
+    height: 200px !important;
+  }
+}

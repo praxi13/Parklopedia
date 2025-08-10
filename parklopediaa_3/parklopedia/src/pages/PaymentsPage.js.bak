@@ -1,0 +1,43 @@
+import React, { useState } from 'react';
+import './PaymentsPage.css';
+
+const initialPayments = [
+  { id: 1, date: '2024-05-01', amount: 200, status: 'Completed' },
+  { id: 2, date: '2024-05-15', amount: 150, status: 'Pending' },
+  { id: 3, date: '2024-06-01', amount: 300, status: 'Completed' },
+];
+
+const PaymentsPage = () => {
+  const [payments, setPayments] = useState(initialPayments);
+
+  const handleMockPayment = () => {
+    alert('Mock payment gateway integration placeholder.');
+  };
+
+  return (
+    <div className="payments-page">
+      <h2>Payment History</h2>
+      <table>
+        <thead>
+          <tr>
+            <th>Date</th>
+            <th>Amount (₹)</th>
+            <th>Status</th>
+          </tr>
+        </thead>
+        <tbody>
+          {payments.map((payment) => (
+            <tr key={payment.id}>
+              <td>{payment.date}</td>
+              <td>{payment.amount}</td>
+              <td>{payment.status}</td>
+            </tr>
+          ))}
+        </tbody>
+      </table>
+      <button className="btn primary" onClick={handleMockPayment}>Make a Payment (Mock)</button>
+    </div>
+  );
+};
+
+export default PaymentsPage;

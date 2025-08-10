@@ -1,0 +1,42 @@
+.parking-location-page {
+  max-width: 400px;
+  margin: 80px auto 2rem;
+  padding: 1rem;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 8px 16px rgba(0,0,0,0.1);
+  text-align: center;
+}
+
+.parking-location-page h2 {
+  color: #007bff;
+  margin-bottom: 1.5rem;
+}
+
+.parking-location-page label {
+  display: block;
+  font-weight: 600;
+  margin-bottom: 1rem;
+  color: #333;
+}
+
+.parking-location-page select {
+  width: 100%;
+  padding: 0.5rem 0.75rem;
+  font-size: 1rem;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  transition: border-color 0.3s ease;
+}
+
+.parking-location-page select:focus {
+  border-color: #007bff;
+  outline: none;
+}
+
+.availability-info p {
+  font-size: 1.2rem;
+  font-weight: 600;
+  color: #28a745;
+}

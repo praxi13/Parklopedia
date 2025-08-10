@@ -1,0 +1,64 @@
+body, .payment-history-page {
+  background: #fff !important;
+}
+
+/* Payment Table Styles */
+.payment-history-container {
+  background: #fff;
+  border-radius: 16px;
+  box-shadow: 0 8px 24px rgba(0,0,0,0.08);
+  padding: 2.5rem 2rem;
+  max-width: 950px;
+  margin: 2rem auto;
+}
+
+.payment-history-title {
+  color: #1a73e8;
+  font-size: 2.2rem;
+  font-weight: 800;
+  text-align: center;
+  margin-bottom: 1.5rem;
+  border-bottom: 3px solid #1a73e8;
+  padding-bottom: 0.5rem;
+}
+
+.payment-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 1.08rem;
+  background: transparent;
+}
+
+.payment-table th, .payment-table td {
+  padding: 1rem 0.7rem;
+  text-align: left;
+}
+
+.payment-table th {
+  background: #f5f7fa;
+  color: #333;
+  font-weight: 700;
+  border-bottom: 2px solid #e0eafc;
+}
+
+.payment-table tr:not(:last-child) {
+  border-bottom: 1px solid #e0eafc;
+}
+
+/* Status Badges */
+.status-badge {
+  display: inline-block;
+  padding: 0.45em 1.2em;
+  border-radius: 20px;
+  font-size: 0.98em;
+  font-weight: 700;
+  letter-spacing: 0.03em;
+  box-shadow: 0 2px 8px rgba(30,60,114,0.08);
+  transition: background 0.2s, color 0.2s;
+}
+
+.status-completed {
+  background: linear-gradient(90deg, #43e97b 0%, #38f9d7 100%);
+  color: #fff;
+  border: 1.5px solid #43e97b;
+}
